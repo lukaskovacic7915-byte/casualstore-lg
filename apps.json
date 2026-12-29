@@ -1,0 +1,885 @@
+[
+    {
+      "id": "com.gabrielecirulli.app2048.webos",
+      "title": "2048 Port for WebOS",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.gabrielecirulli.app2048.webos.png",
+      "manifestUrl": "https://github.com/Kzuismee/2048-Port-for-WebOS/releases/download/1.0.0/manifest.json",
+      "manifest": {
+        "id": "com.gabrielecirulli.app2048.webos",
+        "version": "1.0.0",
+        "type": "web",
+        "title": "2048 Port for WebOS",
+        "appDescription": "Classic 2048 puzzle game ported for LG webOS TVs. Play directly on your TV using Magic Remote or D-Pad.",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.gabrielecirulli.app2048.webos.png",
+        "sourceUrl": "https://github.com/Kzuismee/2048-Port-for-WebOS",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/Kzuismee/2048-Port-for-WebOS/releases/download/1.0.0/com.gabrielecirulli.app2048.webos_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "814f4e95dd9917e240637df7bf91396498e00d92f2fd1f7993a27c3e0e90db19"
+        },
+        "ipkSize": 930444
+      },
+      "pool": "main",
+      "category": "game",
+      "requirements": {
+        "webosRelease": ">=4.0"
+      },
+      "stats": {
+        "downloads": 6026,
+        "stars": 0
+      },
+      "shortDescription": "The classic 2048 puzzle game, played with the remote",
+      "fullDescriptionUrl": "apps/com.gabrielecirulli.app2048.webos/full_description.html"
+    },
+    {
+      "id": "com.github.k4zmu2a.space-cadet-pinball",
+      "title": "3D Pinball \u2013 Space Cadet",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.k4zmu2a.space-cadet-pinball.png",
+      "manifestUrl": "https://github.com/webosbrew/SpaceCadetPinball/releases/download/v0.0.3/webosbrew.manifest.json",
+      "manifest": {
+        "id": "com.github.k4zmu2a.space-cadet-pinball",
+        "version": "0.0.3",
+        "type": "native",
+        "title": "Pinball",
+        "appDescription": "Technical Demo for SpaceCadetPinball",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.k4zmu2a.space-cadet-pinball.png",
+        "sourceUrl": "https://github.com/webosbrew/SpaceCadetPinball",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/webosbrew/SpaceCadetPinball/releases/download/v0.0.3/com.github.k4zmu2a.space-cadet-pinball_0.0.3_arm.ipk",
+        "ipkHash": {
+          "sha256": "00a35773e61d3eba3173fcf3fa2bc9804d2d24ff5c24fa488cc797afe6e16c05"
+        },
+        "ipkSize": 7465122
+      },
+      "pool": "main",
+      "category": "game",
+      "screenshots": [
+        {
+          "url": "https://github.com/user-attachments/assets/b64c979f-7850-49e2-be21-c54bdbe8addc",
+          "caption": null,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/21e05993-494e-41d8-9447-d4c3c5fff63d",
+          "caption": null,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "stats": {
+        "downloads": 88179,
+        "stars": 35
+      },
+      "shortDescription": "Technical Demo for SpaceCadetPinball",
+      "fullDescriptionUrl": "apps/com.github.k4zmu2a.space-cadet-pinball/full_description.html"
+    },
+    {
+      "id": "org.aabytt.webos.custom-screensaver-aerial",
+      "title": "Aerial Screensaver",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/org.aabytt.webos.custom-screensaver-aerial.png",
+      "manifestUrl": "https://github.com/aabytt/custom-screensaver-aerial/releases/download/v3.1.1/org.aabytt.webos.custom-screensaver-aerial.manifest.json",
+      "manifest": {
+        "id": "org.aabytt.webos.custom-screensaver-aerial",
+        "version": "3.1.1",
+        "type": "web",
+        "title": "WebOS Aerial Screensaver",
+        "appDescription": "Aerial custom webOS Screensaver",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/org.aabytt.webos.custom-screensaver-aerial.png",
+        "sourceUrl": "https://github.com/aabytt/custom-screensaver-aerial",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/aabytt/custom-screensaver-aerial/releases/download/v3.1.1/org.aabytt.webos.custom-screensaver-aerial_3.1.1_all.ipk",
+        "ipkHash": {
+          "sha256": "4c9c0ae4ed5ca90867cf495de991e420c3aaf054e424d63e41fcf3bf96c7d393"
+        },
+        "ipkSize": 9663098
+      },
+      "pool": "main",
+      "category": "screensaver",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://github.com/aabytt/custom-screensaver-aerial/assets/84480313/77daf2da-b528-41ba-8377-fff70e6e1fd3",
+          "caption": "Main",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/aabytt/custom-screensaver-aerial/assets/84480313/166f43e7-a3cf-4035-975a-931f282f5655",
+          "caption": null,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/b530640c-56ef-42a5-98eb-f2f8f4dc11aa",
+          "caption": "Settings",
+          "width": 1273,
+          "height": 710
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/e87586c6-4e00-47c6-8285-925c8e4fa646",
+          "caption": "Playlist editor",
+          "width": 1264,
+          "height": 705
+        }
+      ],
+      "stats": {
+        "downloads": 46976,
+        "stars": 36
+      },
+      "shortDescription": "Aerial custom webOS Screensaver",
+      "fullDescriptionUrl": "apps/org.aabytt.webos.custom-screensaver-aerial/full_description.html"
+    },
+    {
+      "id": "io.github.haydengriffin.afterglow",
+      "title": "Afterglow",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.haydengriffin.afterglow.png",
+      "manifestUrl": "https://github.com/HaydenGriffin/afterglow/releases/download/v1.6.1/io.github.haydengriffin.afterglow.manifest.json",
+      "manifest": {
+        "id": "io.github.haydengriffin.afterglow",
+        "version": "1.6.1",
+        "type": "web",
+        "title": "Afterglow",
+        "appDescription": "Music Assistant TV companion: MilkDrop visuals, artwork, lyrics and playback",
+        "sourceUrl": "https://github.com/HaydenGriffin/afterglow",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.haydengriffin.afterglow.png",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/HaydenGriffin/afterglow/releases/download/v1.6.1/io.github.haydengriffin.afterglow_1.6.1_all.ipk",
+        "ipkHash": {
+          "sha256": "2f33a8e6e5524fef4921674f5160d58c9345cd217d4e8492fe28595bcb574ea1"
+        },
+        "ipkSize": 809338
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/lyrics.jpg",
+          "caption": "Lyrics view, with word-by-word karaoke",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/album.jpg",
+          "caption": "Album view",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/visuals-track.jpg",
+          "caption": "MilkDrop visuals with the track card",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/controls.jpg",
+          "caption": "Playback controls over the visuals",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/search.jpg",
+          "caption": "Searching the Music Assistant library",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/queue.jpg",
+          "caption": "The queue, the speaker it plays on and playback options",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/idle.jpg",
+          "caption": "The idle poster while the music is paused",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/settings.jpg",
+          "caption": "Settings",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/sign-in.jpg",
+          "caption": "Signing in to Music Assistant on first launch",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "stats": {
+        "downloads": 1048,
+        "stars": 3
+      },
+      "shortDescription": "Music Assistant TV companion: MilkDrop visuals, artwork, lyrics and playback",
+      "fullDescriptionUrl": "apps/io.github.haydengriffin.afterglow/full_description.html"
+    },
+    {
+      "id": "com.amazoff.patcher",
+      "title": "AmazOff Patcher",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.amazoff.patcher.png",
+      "manifestUrl": "https://github.com/azoffshowy/AmazOff/releases/download/v_0.2.3/org.webosbrew.manifest.json",
+      "manifest": {
+        "id": "com.amazoff.patcher",
+        "version": "0.2.3",
+        "type": "native",
+        "title": "AmazOff Patcher",
+        "appDescription": "Amazon Prime Video Patcher",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.amazoff.patcher.png",
+        "sourceUrl": "https://github.com/azoffshowy/AmazOff",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/azoffshowy/AmazOff/releases/download/v_0.2.3/com.amazoff.patcher_0.2.3_all.ipk",
+        "ipkHash": {
+          "sha256": "74350e221597b320d4c9b5604f91138962da2b8c23160ac11cd590ec3b096b60"
+        },
+        "ipkSize": 2934448
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "stats": {
+        "downloads": 22341,
+        "stars": 52
+      },
+      "shortDescription": "Amazon Prime Video Patcher",
+      "fullDescriptionUrl": "apps/com.amazoff.patcher/full_description.html"
+    },
+    {
+      "id": "com.pirate.refresh",
+      "title": "Auto Dev Token Refresh",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.pirate.refresh.png",
+      "manifestUrl": "https://github.com/LucifersCircle/WebOS-Token-Refresh-App/releases/download/v1.0.4/manifest.json",
+      "manifest": {
+        "id": "com.pirate.refresh",
+        "version": "1.0.4",
+        "type": "web",
+        "title": "Auto Token Refresh",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.pirate.refresh.png",
+        "sourceUrl": "https://github.com/LucifersCircle/WebOS-Token-Refresh-App/releases/download/v1.0.4/com.pirate.refresh_1.0.4_all.ipk",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/LucifersCircle/WebOS-Token-Refresh-App/releases/download/v1.0.4/com.pirate.refresh_1.0.4_all.ipk",
+        "ipkHash": {
+          "sha256": "534b133afe1b28f0fbec95595a60316bce0219c6c9af17093a700873886317d0"
+        },
+        "ipkSize": 111764,
+        "installedSize": 206468
+      },
+      "pool": "main",
+      "category": "system",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "stats": {
+        "downloads": 104481,
+        "stars": 42
+      },
+      "shortDescription": "Keeps your Developer Mode session token refreshed automatically",
+      "fullDescriptionUrl": "apps/com.pirate.refresh/full_description.html"
+    },
+    {
+      "id": "com.biliwebos.app",
+      "title": "BiliTV",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.biliwebos.app.png",
+      "manifestUrl": "https://github.com/asdf17128/bili-webos/releases/download/v2.9.0/com.biliwebos.app.manifest.json",
+      "manifest": {
+        "id": "com.biliwebos.app",
+        "version": "2.9.0",
+        "type": "web",
+        "title": "BiliTV",
+        "appDescription": "Bilibili client for webOS TV",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.biliwebos.app.png",
+        "sourceUrl": "https://github.com/asdf17128/bili-webos",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/asdf17128/bili-webos/releases/download/v2.9.0/com.biliwebos.app_2.9.0_all.ipk",
+        "ipkHash": {
+          "sha256": "3f2f90187b7fc7a34ae11b4389f65989d24a07a3326e4747d05d4a7b1310650f"
+        },
+        "ipkSize": 773852
+      },
+      "pool": "main",
+      "category": "streaming",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/asdf17128/bili-webos/ff4264586ac816a6d1d2bb44da84861a42988f86/docs/screenshots/v2/home.jpg",
+          "caption": null,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/asdf17128/bili-webos/ff4264586ac816a6d1d2bb44da84861a42988f86/docs/screenshots/v2/navigation.jpg",
+          "caption": null,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/asdf17128/bili-webos/ff4264586ac816a6d1d2bb44da84861a42988f86/docs/screenshots/v2/search.png",
+          "caption": null,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/asdf17128/bili-webos/ff4264586ac816a6d1d2bb44da84861a42988f86/docs/screenshots/v2/settings.png",
+          "caption": null,
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "stats": {
+        "downloads": 18826,
+        "stars": 179
+      },
+      "shortDescription": "Bilibili client for webOS TV",
+      "fullDescriptionUrl": "apps/com.biliwebos.app/full_description.html"
+    },
+    {
+      "id": "pl.krzywro.webos-bluetooth-disabler",
+      "title": "Bluetooth Disabler",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/pl.krzywro.webos-bluetooth-disabler.png",
+      "manifestUrl": "https://github.com/krzywro/webos-bluetooth-disabler/releases/download/v1.1.0/pl.krzywro.webos-bluetooth-disabler.manifest.json",
+      "manifest": {
+        "id": "pl.krzywro.webos-bluetooth-disabler",
+        "version": "1.1.0",
+        "type": "web",
+        "title": "webOS Bluetooth Disabler",
+        "appDescription": "Laugh in the face of the settings and disable Bluetooth anyway!",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/pl.krzywro.webos-bluetooth-disabler.png",
+        "sourceUrl": "https://github.com/krzywro/webos-bluetooth-disabler",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/krzywro/webos-bluetooth-disabler/releases/download/v1.1.0/pl.krzywro.webos-bluetooth-disabler_1.1.0_all.ipk",
+        "ipkHash": {
+          "sha256": "94721830a756e24c9d10791fe07ec7e86aed6ce345b6a0206a3fc76fe39bae57"
+        },
+        "ipkSize": 2934376
+      },
+      "pool": "main",
+      "category": "utility",
+      "stats": {
+        "downloads": 15806,
+        "stars": 8
+      },
+      "shortDescription": "Laugh in the face of the settings and disable Bluetooth anyway!",
+      "fullDescriptionUrl": "apps/pl.krzywro.webos-bluetooth-disabler/full_description.html"
+    },
+    {
+      "id": "com.breezyfin.app",
+      "title": "Breezyfin",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.breezyfin.app.png",
+      "manifestUrl": "https://github.com/botagas/Breezyfin/releases/download/v0.2.3/com.breezyfin.app.manifest.json",
+      "manifest": {
+        "id": "com.breezyfin.app",
+        "version": "0.2.3",
+        "type": "web",
+        "title": "Breezyfin",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.breezyfin.app.png",
+        "sourceUrl": "https://github.com/botagas/Breezyfin",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/botagas/Breezyfin/releases/download/v0.2.3/com.breezyfin.app_0.2.3_all.ipk",
+        "ipkHash": {
+          "sha256": "8870e479278c56186b47d465166dc179b4990863fd73277e20eab54645006031"
+        },
+        "appDescription": "Jellyfin client for LG TVs running webOS 22 (webOS 7) or newer. Support for webOS 6 is experimental.",
+        "ipkSize": 19721348
+      },
+      "pool": "main",
+      "category": "homemedia",
+      "requirements": {
+        "webosRelease": ">=7.0"
+      },
+      "stats": {
+        "downloads": 17876,
+        "stars": 76
+      },
+      "shortDescription": "Jellyfin client for LG TVs running webOS 22 (webOS 7) or newer. Support for webOS 6 is experimental.",
+      "fullDescriptionUrl": "apps/com.breezyfin.app/full_description.html"
+    },
+    {
+      "id": "org.webosbrew.cccbib",
+      "title": "CCCBib",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/org.webosbrew.cccbib.png",
+      "manifestUrl": "https://github.com/volkovmqx/cccbib/releases/download/v1.2.1/org.webosbrew.cccbib.manifest.json",
+      "manifest": {
+        "id": "org.webosbrew.cccbib",
+        "version": "1.2.1",
+        "type": "web",
+        "title": "CCCBib",
+        "appDescription": "media.ccc.de library application (EXPERIMENTAL)",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/org.webosbrew.cccbib.png",
+        "sourceUrl": "https://github.com/volkovmqx/cccbib",
+        "ipkUrl": "https://github.com/volkovmqx/cccbib/releases/download/v1.2.1/org.webosbrew.cccbib_1.2.1_all.ipk",
+        "ipkHash": {
+          "sha256": "892aa77b63c3ad8351864edfa423a6ef5376747e1b8b7fa59e19fb212fc80f93"
+        },
+        "ipkSize": 961954
+      },
+      "pool": "main",
+      "category": "streaming",
+      "requirements": {
+        "webosRelease": ">=4.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://github.com/volkovmqx/cccbib/blob/main/.github/screenshots/screenshot1.png?raw=true",
+          "caption": null,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://github.com/volkovmqx/cccbib/blob/main/.github/screenshots/screenshot2.png?raw=true",
+          "caption": null,
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "stats": {
+        "downloads": 23837,
+        "stars": 20
+      },
+      "shortDescription": "media.ccc.de library application (EXPERIMENTAL)",
+      "fullDescriptionUrl": "apps/org.webosbrew.cccbib/full_description.html"
+    },
+    {
+      "id": "org.chocolate-doom.demo",
+      "title": "Chocolate Doom Demo",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/org.chocolate-doom.demo.png",
+      "manifestUrl": "https://github.com/webosbrew/chocolate-doom/releases/download/webos-demo-0.0.3/org.chocolate-doom.demo.manifest.json",
+      "manifest": {
+        "id": "org.chocolate-doom.demo",
+        "version": "0.0.3",
+        "type": "native",
+        "title": "Chocolate Doom Demo",
+        "appDescription": "Technical Demo for Chocolate Doom",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/org.chocolate-doom.demo.png",
+        "sourceUrl": "https://github.com/webosbrew/chocolate-doom",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/webosbrew/chocolate-doom/releases/download/webos-demo-0.0.3/org.chocolate-doom.demo_0.0.3_arm.ipk",
+        "ipkHash": {
+          "sha256": "6530afa29670e710d4fb324b0a36a268369e72d27bb0351fcc8652ed2f99ac71"
+        },
+        "ipkSize": 3215992
+      },
+      "pool": "main",
+      "category": "game",
+      "screenshots": [
+        {
+          "url": "https://github.com/user-attachments/assets/afcccb0d-9c5c-4d74-8d29-6933e6493431",
+          "caption": null,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/68a78619-e343-4b4f-9796-25af3ba45f0d",
+          "caption": null,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/ea26b2b3-3c7e-4e10-9d7a-d34d45c3bc66",
+          "caption": null,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "stats": {
+        "downloads": 51729,
+        "stars": 16
+      },
+      "shortDescription": "Technical Demo for Chocolate Doom",
+      "fullDescriptionUrl": "apps/org.chocolate-doom.demo/full_description.html"
+    },
+    {
+      "id": "io.github.sarahahzub.chromium",
+      "title": "Chromium Browser",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.sarahahzub.chromium.png",
+      "manifestUrl": "https://github.com/sarahahzub/WebOS-Chromium/releases/download/v1.1.39/io.github.sarahahzub.chromium.manifest.json",
+      "manifest": {
+        "id": "io.github.sarahahzub.chromium",
+        "version": "1.1.39",
+        "type": "native",
+        "title": "Chromium Browser",
+        "appDescription": "Native Chromium with the full Chrome UI, GPU rendering and hardware video decoding",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.sarahahzub.chromium.png",
+        "sourceUrl": "https://github.com/sarahahzub/WebOS-Chromium",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/sarahahzub/WebOS-Chromium/releases/download/v1.1.39/io.github.sarahahzub.chromium_1.1.39_arm.ipk",
+        "ipkHash": {
+          "sha256": "8f88f62812f9b6793bdc79c212d65fbb89d7c3cfe21489b1f222287c36510e87"
+        },
+        "ipkSize": 118280444
+      },
+      "pool": "main",
+      "category": "internet",
+      "requirements": {
+        "webosRelease": ">=4.4"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/sarahahzub/WebOS-Chromium/e772202038c5ba5fa3c7423d787d9a56210e6d23/assets/screenshots/new-tab.png",
+          "caption": "New Tab page",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sarahahzub/WebOS-Chromium/e772202038c5ba5fa3c7423d787d9a56210e6d23/assets/screenshots/google.png",
+          "caption": "Google search",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sarahahzub/WebOS-Chromium/e772202038c5ba5fa3c7423d787d9a56210e6d23/assets/screenshots/github.png",
+          "caption": "A GitHub page",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sarahahzub/WebOS-Chromium/e772202038c5ba5fa3c7423d787d9a56210e6d23/assets/screenshots/about.png",
+          "caption": "About Chromium",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sarahahzub/WebOS-Chromium/e772202038c5ba5fa3c7423d787d9a56210e6d23/assets/screenshots/extensions.png",
+          "caption": "Extensions, with TV Tools built in",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "stats": {
+        "downloads": 29898,
+        "stars": 68
+      },
+      "shortDescription": "Chromium 151 with the full Chrome interface, made for the TV",
+      "fullDescriptionUrl": "apps/io.github.sarahahzub.chromium/full_description.html"
+    },
+    {
+      "id": "com.crunchyroll.webos",
+      "title": "Crunchyroll",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.crunchyroll.webos.png",
+      "manifestUrl": "https://github.com/mateussouzaweb/crunchyroll-webos/releases/download/v1.10.2/webosbrew.manifest.json",
+      "manifest": {
+        "id": "com.crunchyroll.webos",
+        "version": "1.10.2",
+        "type": "web",
+        "title": "Crunchyroll",
+        "appDescription": "Unofficial Crunchyroll app for WebOS TV",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.crunchyroll.webos.png",
+        "sourceUrl": "https://github.com/mateussouzaweb/crunchyroll-webos",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/mateussouzaweb/crunchyroll-webos/releases/download/v1.10.2/com.crunchyroll.webos_1.10.2_all.ipk",
+        "ipkHash": {
+          "sha256": "b0233bf0e17f30ea288d13df194628c00e5a376b281a066f37ce95538c648193"
+        },
+        "ipkSize": 1241292
+      },
+      "pool": "main",
+      "category": "streaming",
+      "detailIconUri": "https://raw.githubusercontent.com/mateussouzaweb/crunchyroll-webos/v1.8.0/src/images/512px.png",
+      "requirements": {
+        "webosRelease": ">=4.0"
+      },
+      "stats": {
+        "downloads": 128427,
+        "stars": 99
+      },
+      "shortDescription": "Unofficial Crunchyroll app for WebOS TV",
+      "fullDescriptionUrl": "apps/com.crunchyroll.webos/full_description.html"
+    },
+    {
+      "id": "com.crunchyroll.stream.app",
+      "title": "Crunchyroll Stream",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.crunchyroll.stream.app.png",
+      "manifestUrl": "https://github.com/ediaz23/crunchyroll-webos-stream/releases/download/v2.2.0/org.webosbrew.manifest.json",
+      "manifest": {
+        "id": "com.crunchyroll.stream.app",
+        "version": "2.2.0",
+        "type": "web",
+        "title": "Crunchyroll Stream",
+        "appDescription": "Unofficial Crunchyroll app for LG Smart TVs.",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.crunchyroll.stream.app.png",
+        "sourceUrl": "https://github.com/ediaz23/crunchyroll-webos-stream",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/ediaz23/crunchyroll-webos-stream/releases/download/v2.2.0/com.crunchyroll.stream.app_2.2.0_all.ipk",
+        "ipkHash": {
+          "sha256": "7a135f970814aea26f559b41940c5ed0d419cfbf1b59d0557bffb744f0397dc6"
+        },
+        "ipkSize": 3028472
+      },
+      "pool": "main",
+      "category": "streaming",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://github.com/ediaz23/crunchyroll-webos-stream/blob/1a6ba0ec544d1c349166e00f4c1309af9480af3e/screenshots/1_warning.jpg?raw=true",
+          "caption": "Warning Screen",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/ediaz23/crunchyroll-webos-stream/blob/1a6ba0ec544d1c349166e00f4c1309af9480af3e/screenshots/2_login.jpg?raw=true",
+          "caption": "Login Screen",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/ediaz23/crunchyroll-webos-stream/blob/1a6ba0ec544d1c349166e00f4c1309af9480af3e/screenshots/3_profile.jpg?raw=true",
+          "caption": "Profile Screen",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/ediaz23/crunchyroll-webos-stream/blob/1a6ba0ec544d1c349166e00f4c1309af9480af3e/screenshots/4_feed.jpg?raw=true",
+          "caption": "Feed Screen",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/ediaz23/crunchyroll-webos-stream/blob/1a6ba0ec544d1c349166e00f4c1309af9480af3e/screenshots/5_detail.jpg?raw=true",
+          "caption": "Details Screen",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "stats": {
+        "downloads": 39920,
+        "stars": 23
+      },
+      "shortDescription": "Unofficial Crunchyroll app for LG Smart TVs.",
+      "fullDescriptionUrl": "apps/com.crunchyroll.stream.app/full_description.html"
+    },
+    {
+      "id": "org.webosbrew.custom-screensaver",
+      "title": "Custom Screensaver",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/org.webosbrew.custom-screensaver.png",
+      "manifestUrl": "https://github.com/webosbrew/custom-screensaver/releases/download/v1.0.1/org.webosbrew.custom-screensaver.manifest.json",
+      "manifest": {
+        "id": "org.webosbrew.custom-screensaver",
+        "version": "1.0.1",
+        "type": "web",
+        "title": "Custom Screensaver",
+        "appDescription": "The last custom webOS Screensaver you will ever need",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/org.webosbrew.custom-screensaver.png",
+        "sourceUrl": "https://github.com/webosbrew/custom-screensaver",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/webosbrew/custom-screensaver/releases/download/v1.0.1/org.webosbrew.custom-screensaver_1.0.1_all.ipk",
+        "ipkHash": {
+          "sha256": "436f1ccc5a3976ae3cd85ca4a8e4fc6156c309b59e53563ff906c629728fdbca"
+        },
+        "ipkSize": 780292
+      },
+      "pool": "main",
+      "category": "screensaver",
+      "screenshots": [
+        {
+          "url": "https://github.com/user-attachments/assets/cbea1891-dd62-4bd9-9b0a-18d7022ba70f",
+          "caption": null,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/57e9d952-b1fd-4459-9b79-5bf3fa0526fd",
+          "caption": null,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "stats": {
+        "downloads": 60640,
+        "stars": 23
+      },
+      "shortDescription": "The last custom webOS Screensaver you will ever need",
+      "fullDescriptionUrl": "apps/org.webosbrew.custom-screensaver/full_description.html"
+    },
+    {
+      "id": "io.github.beatcracker.decoderbench",
+      "title": "Decoder bench",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.beatcracker.decoderbench.png",
+      "manifestUrl": "https://github.com/beatcracker/decoder-bench/releases/download/v1.1.0/io.github.beatcracker.decoderbench.manifest.json",
+      "manifest": {
+        "id": "io.github.beatcracker.decoderbench",
+        "version": "1.1.0",
+        "type": "native",
+        "title": "Decoder bench",
+        "appDescription": "Native decoder benchmark for rooted LG webOS TVs.",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.beatcracker.decoderbench.png",
+        "sourceUrl": "https://github.com/beatcracker/decoder-bench",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/beatcracker/decoder-bench/releases/download/v1.1.0/io.github.beatcracker.decoderbench_1.1.0_arm.ipk",
+        "ipkHash": {
+          "sha256": "de0ca2a186a02b158c4a4d183768fc9f2c7a70b3222e6ac70fa1d36f5ea09a47"
+        },
+        "ipkSize": 9074018
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=4.0"
+      },
+      "stats": {
+        "downloads": 4075,
+        "stars": 7
+      },
+      "shortDescription": "Native decoder benchmark for rooted LG webOS TVs.",
+      "fullDescriptionUrl": "apps/io.github.beatcracker.decoderbench/full_description.html"
+    },
+    {
+      "id": "com.cheerchen.decotv",
+      "title": "DecoTV",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.cheerchen.decotv.png",
+      "manifestUrl": "https://github.com/CheerChen/decotv-webos/releases/download/v0.7.0/com.cheerchen.decotv.manifest.json",
+      "manifest": {
+        "id": "com.cheerchen.decotv",
+        "version": "0.7.0",
+        "type": "web",
+        "title": "DecoTV",
+        "appDescription": "DecoTV client for webOS \u2014 self-hosted server required",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.cheerchen.decotv.png",
+        "sourceUrl": "https://github.com/CheerChen/decotv-webos",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/CheerChen/decotv-webos/releases/download/v0.7.0/com.cheerchen.decotv_0.7.0_all.ipk",
+        "ipkHash": {
+          "sha256": "3e2d0149fcca5a7acd6a1d2846ff98742fb24d6c8913a54219283f9c85545735"
+        },
+        "ipkSize": 303688
+      },
+      "pool": "main",
+      "category": "homemedia",
+      "requirements": {
+        "webosRelease": ">=7.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/CheerChen/decotv-webos/03dba9765fa1e3c3a4bf9c3f9c3a6ceb2f479afb/assets/screenshots/home.en.webp",
+          "caption": "Home",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CheerChen/decotv-webos/03dba9765fa1e3c3a4bf9c3f9c3a6ceb2f479afb/assets/screenshots/search.en.webp",
+          "caption": "Search",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CheerChen/decotv-webos/03dba9765fa1e3c3a4bf9c3f9c3a6ceb2f479afb/assets/screenshots/library.en.webp",
+          "caption": "Library",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CheerChen/decotv-webos/03dba9765fa1e3c3a4bf9c3f9c3a6ceb2f479afb/assets/screenshots/detail.en.webp",
+          "caption": "Details",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CheerChen/decotv-webos/03dba9765fa1e3c3a4bf9c3f9c3a6ceb2f479afb/assets/screenshots/player.webp",
+          "caption": "Player",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CheerChen/decotv-webos/03dba9765fa1e3c3a4bf9c3f9c3a6ceb2f479afb/assets/screenshots/settings.en.webp",
+          "caption": "Settings",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "stats": {
+        "downloads": 4453,
+        "stars": 1
+      },
+      "shortDescription": "DecoTV client for webOS \u2014 self-hosted server required",
+      "fullDescriptionUrl": "apps/com.cheerchen.decotv/full_description.html"
+    },
+    {
+      "id": "io.github.josippapez.dtsenabler",
+      "title": "DTS Enabler",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
+      "manifestUrl": "https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.123.3/io.github.josippapez.dtsenabler.manifest.json",
+      "manifest": {
+        "id": "io.github.josippapez.dtsenabler",
+        "version": "2.123.3",
+        "type": "web",
+        "title": "DTS Enabler",
+        "appDescription": "Restores DTS and Dolby TrueHD sound on rooted LG TVs with webOS 25 or 26 firmware, in MKV, MP4, TS and M2TS. Also restores DTS on OLED A1, C1 and G1 (webOS 6) and OLED CX (webOS 5), with TrueHD as an experimental switch. On OLED C2, G2 and CS with webOS 22 to 24 firmware it offers experimental DTS, where LG's files match a TV the app knows, with TrueHD and 5.1 to an eARC receiver as experimental switches not tested on a TV yet. Needs root and the Homebrew Channel.",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
+        "sourceUrl": "https://github.com/josippapez/dts_restore_plus",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.123.3/io.github.josippapez.dtsenabler_2.123.3_all.ipk",
+        "ipkSize": 40755426,
+        "ipkHash": {
+          "sha256": "ba421f686cd244972dab76a4972d8d65eddeb7c8a2658743fcc47a79d19a989b"
+        }
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/josippapez/dts_restore_plus/main/assets/screenshot-home.png",
+          "caption": "DTS and TrueHD sound is on",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/josippapez/dts_restore_plus/main/assets/screenshot-sound.png",
+          "caption": "Choosing what the TV sends to a receiver",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://raw.githubusercontent.com/josippapez/dts_restore_plus/main/assets/screenshot-picture.png",
+          "caption": "Dolby Vision and other switches in More settings",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "stats": {
+        "downloads": 6013,
+        "stars": 138
+      },
+      "shortDescription": "DTS and Dolby TrueHD sound on rooted LG TVs whose firmware can't play it",
+      "fullDescriptionUrl": "apps/io.github.josippapez.dtsenabler/full_description.html"
+    },
+    {
+      "id": "com.halfbrick.fruitninja",
+      "title": "Fruit Ninja",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.halfbrick.fruitninja.png",
+      "manifestUrl": "https://github.com/mariotaku/FruitNinja/releases/download/v1.6.1-6/com.halfbrick.fruitninja.manifest.json",
+      "manifest": {
+        "id": "com.halfbrick.fruitninja",
+        "version": "1.601.6",
+        "type": "native",
+        "title": "Fruit Ninja",
+        "appDescription": "The worldwide smash hit game Fruit Ninja is now available on webOS (unofficial)!",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.halfbrick.fruitninja.png",
+        "sourceUrl": "https://github.com/mariotaku/FruitNinja",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/mariotaku/FruitNinja/releases/download/v1.6.1-6/com.halfbrick.fruitninja_1.601.6_arm.ipk",
+        "ipkHash": {
+          "sha256": "d2c0fe8a30a2debcc7ed4caa9335914fa15242c5119c6f2ac76a2ff657d17183"
+        },
+        "ipkSize": 6487150,
+        "installedSize": 9977697
+      },
+      "pool": "main",
+      "category": "game",
+      "stats": {
+        "downloads": 15822,
+        "stars": 25
+      },
+      "shortDescription": "The worldwide smash hit game Fruit Ninja is now available on webOS (unofficial)!",
+      "fullDescriptionUrl": "apps/com.halfbrick.fruitninja/full_description.html"
+    }
+    ]
